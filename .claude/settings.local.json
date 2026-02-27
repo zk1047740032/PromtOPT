@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv .venv)",
+      "Bash(source .venv/Scripts/activate)",
+      "Bash(pip install keyboard pyperclip google-generativeai PyQt6)",
+      "Bash(python main.py)",
+      "Bash(pip install zhipuai)",
+      "Bash(pip install sniffio)",
+      "Bash(python test_api.py)",
+      "Bash(pip install keyboard)",
+      "Bash(pip install pyperclip PyQt6)",
+      "Bash(c:python314python.exe -m pip install keyboard pyperclip PyQt6 zhipuai sniffio)",
+      "Bash(C:/python314/python.exe -m pip install keyboard pyperclip PyQt6 zhipuai sniffio)",
+      "WebFetch(domain:docs.siliconflow.cn)",
+      "WebFetch(domain:cloud.siliconflow.cn)",
+      "Bash(python resources/generate_icon.py)",
+      "Bash(python -m pip install pillow -q)",
+      "Bash(pyinstaller --onefile --windowed --icon=\"resources/app_icon.ico\" --name=\"PromptOPT\" --add-data=\"resources;resources\" --distpath=\"C:/Users/admin/Desktop\" main.py)",
+      "Bash(pyinstaller --onefile --windowed --icon=\"resources/app_icon.ico\" --name=\"PromptOPT\" --add-data=\"resources;resources\" --distpath=\"C:/Users/admin/Desktop\" --exclude-module=PyQt5 --exclude-module=PyQt5-Qt5 --exclude-module=PyQt5_sip main.py)",
+      "Bash(pip install openai)"
+    ]
+  }
+}
